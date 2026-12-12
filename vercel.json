@@ -7,11 +7,5 @@
     "api/luma-events.js": {
       "maxDuration": 30
     }
-  },
-  "crons": [
-    {
-      "path": "/api/luma-events",
-      "schedule": "17 */3 * * *"
-    }
-  ]
+  }
 }
