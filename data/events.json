@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T21:46:22.362Z",
+  "generatedAt": "2026-12-14T14:18:25.565Z",
   "sourceCount": 3,
-  "eventCount": 38,
+  "eventCount": 41,
   "nextWindowDays": 31,
   "live": true,
   "errors": [],
@@ -20,7 +20,7 @@
       "url": "https://lu.ma/claude-xspn",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
@@ -39,7 +39,7 @@
       "url": "https://lu.ma/0vekusxu",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "udyog vihar",
       "enriched": false
@@ -58,26 +58,7 @@
       "url": "https://www.meetup.com/gurgaon-electronics-meetup/events/317579558/",
       "source": "Meetup",
       "sourceName": "Meetup Gurgaon public listings",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
-      "geocoded": "nominatim",
-      "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
-      "enriched": false
-    },
-    {
-      "id": "meetup-aHR0cHM6Ly93d3cubW",
-      "title": "Gurgaon – Social Meetup",
-      "description": "",
-      "start": "2026-12-15T14:30:00.000Z",
-      "end": "2026-12-15T17:30:00.000Z",
-      "location": "Gurugram",
-      "city": "Gurugram",
-      "lat": 28.4238123,
-      "lng": 77.0655926,
-      "price": "See source",
-      "url": "https://www.meetup.com/ncr-social-circle/events/317722957/",
-      "source": "Meetup",
-      "sourceName": "Meetup Gurgaon public listings",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
@@ -96,7 +77,7 @@
       "url": "https://www.meetup.com/delhi-argentine-tango-meetup/events/317592799/",
       "source": "Meetup",
       "sourceName": "Meetup Gurgaon public listings",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -115,7 +96,7 @@
       "url": "https://lu.ma/cjj6x3id",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "cyber city",
       "enriched": false
@@ -134,7 +115,7 @@
       "url": "https://lu.ma/qh10twul",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "udyog vihar",
       "enriched": false
@@ -153,7 +134,7 @@
       "url": "https://lu.ma/scr9akpv",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
@@ -172,7 +153,7 @@
       "url": "https://lu.ma/6h9udlnu",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "udyog vihar",
       "enriched": false
@@ -191,7 +172,7 @@
       "url": "https://lu.ma/t3h29mbn",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
@@ -210,7 +191,7 @@
       "url": "https://lu.ma/gk5alf1x",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -229,7 +210,7 @@
       "url": "https://lu.ma/soxg3flb",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -248,7 +229,7 @@
       "url": "https://lu.ma/gcixp11m",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -267,7 +248,7 @@
       "url": "https://lu.ma/lan9hgie",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -286,26 +267,7 @@
       "url": "https://lu.ma/0d0gpz85",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
-      "geocoded": "area-fallback",
-      "geocodeQuery": "gurugram",
-      "enriched": false
-    },
-    {
-      "id": "luma-aHR0cHM6Ly9sdS5tYS",
-      "title": "The Beauty PayDay",
-      "description": "",
-      "start": "2026-12-19T05:30:00.000Z",
-      "end": "2026-12-20T11:30:00.000Z",
-      "location": "Good Earth Business Bay I, ground floor, Sector 58, Gurugram, Haryana 122098, India",
-      "city": "Gurugram",
-      "lat": 28.4595,
-      "lng": 77.0266,
-      "price": "See source",
-      "url": "https://lu.ma/pjwikw7p",
-      "source": "Luma",
-      "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -324,9 +286,28 @@
       "url": "https://lu.ma/fgn8hu9y",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
+      "enriched": false
+    },
+    {
+      "id": "luma-aHR0cHM6Ly9sdS5tYS",
+      "title": "The Beauty PayDay",
+      "description": "",
+      "start": "2026-12-19T05:30:00.000Z",
+      "end": "2026-12-20T11:30:00.000Z",
+      "location": "Good Earth Business Bay I, ground floor, Sector 58, Gurugram, Haryana 122098, India",
+      "city": "Gurugram",
+      "lat": 28.4595,
+      "lng": 77.0266,
+      "price": "See source",
+      "url": "https://lu.ma/pjwikw7p",
+      "source": "Luma",
+      "sourceName": "Luma Gurugram",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
+      "geocoded": "area-fallback",
+      "geocodeQuery": "gurugram",
       "enriched": false
     },
     {
@@ -343,7 +324,7 @@
       "url": "https://www.meetup.com/delhi-human-resources-meetup-group/events/317129991/",
       "source": "Meetup",
       "sourceName": "Meetup Gurgaon public listings",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
@@ -362,9 +343,28 @@
       "url": "https://www.meetup.com/founders-club-gurgaon/events/317249635/",
       "source": "Meetup",
       "sourceName": "Meetup Gurgaon public listings",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurgaon, Gurugram, Haryana, India",
+      "enriched": false
+    },
+    {
+      "id": "luma-aHR0cHM6Ly9sdS5tYS",
+      "title": "FOUNDER YATRA – BEYOND THE ORDINARY | Founder Stories, Startup Pitching & Networking",
+      "description": "",
+      "start": "2026-12-19T09:00:00.000Z",
+      "end": "2026-12-19T12:00:00.000Z",
+      "location": "Ofis square | coworking in sohna road, 4th floor, Block-1, VATIKA BUSINESS PARK, Badshahpur Sohna Rd, Vatika City, Block W, Sector 49, Gurugram, Haryana 122018, India",
+      "city": "Gurugram",
+      "lat": 28.4121,
+      "lng": 77.0612,
+      "price": "See source",
+      "url": "https://lu.ma/zh3np9bj",
+      "source": "Luma",
+      "sourceName": "Luma Gurugram",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
+      "geocoded": "area-fallback",
+      "geocodeQuery": "sohna road",
       "enriched": false
     },
     {
@@ -381,7 +381,7 @@
       "url": "https://lu.ma/dqgp9s0l",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -400,7 +400,7 @@
       "url": "https://lu.ma/cvcaw8j6",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
@@ -419,7 +419,7 @@
       "url": "https://lu.ma/zgq191bs",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
@@ -438,7 +438,7 @@
       "url": "https://lu.ma/h67ekw2j",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -457,7 +457,7 @@
       "url": "https://lu.ma/9jf08d35",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
@@ -476,7 +476,7 @@
       "url": "https://www.meetup.com/founders-club-gurgaon/events/317425135/",
       "source": "Meetup",
       "sourceName": "Meetup Gurgaon public listings",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "unlocated",
       "enriched": false
     },
@@ -494,7 +494,7 @@
       "url": "https://www.meetup.com/ncr-social-circle/events/317722974/",
       "source": "Meetup",
       "sourceName": "Meetup Gurgaon public listings",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
@@ -513,7 +513,7 @@
       "url": "https://lu.ma/vlg96h4t",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "dlf phase",
       "enriched": false
@@ -532,7 +532,7 @@
       "url": "https://lu.ma/h3ds6ipp",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -551,9 +551,28 @@
       "url": "https://lu.ma/09npwke3",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
+      "enriched": false
+    },
+    {
+      "id": "meetup-aHR0cHM6Ly93d3cubW",
+      "title": "Conversations Over Coffee. - (Gurgaon)",
+      "description": "",
+      "start": "2026-12-20T09:30:00.000Z",
+      "end": "2026-12-20T11:30:00.000Z",
+      "location": "Gurugram",
+      "city": "Gurugram",
+      "lat": 28.4238123,
+      "lng": 77.0655926,
+      "price": "See source",
+      "url": "https://www.meetup.com/ncr-social-circle/events/317773471/",
+      "source": "Meetup",
+      "sourceName": "Meetup Gurgaon public listings",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
+      "geocoded": "nominatim",
+      "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
     },
     {
@@ -570,7 +589,7 @@
       "url": "https://www.meetup.com/brishtis-book-club/events/317797975/",
       "source": "Meetup",
       "sourceName": "Meetup Gurgaon public listings",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -589,7 +608,7 @@
       "url": "https://lu.ma/0wdun1m4",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "nominatim",
       "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
@@ -608,9 +627,28 @@
       "url": "https://lu.ma/59f1wzpm",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "cyber city",
+      "enriched": false
+    },
+    {
+      "id": "meetup-aHR0cHM6Ly93d3cubW",
+      "title": "Gurgaon – Social Meetup",
+      "description": "",
+      "start": "2026-12-23T14:30:00.000Z",
+      "end": "2026-12-23T17:30:00.000Z",
+      "location": "Gurugram",
+      "city": "Gurugram",
+      "lat": 28.4238123,
+      "lng": 77.0655926,
+      "price": "See source",
+      "url": "https://www.meetup.com/ncr-social-circle/events/317722957/",
+      "source": "Meetup",
+      "sourceName": "Meetup Gurgaon public listings",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
+      "geocoded": "nominatim",
+      "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
     },
     {
@@ -627,7 +665,7 @@
       "url": "https://www.meetup.com/gurgaon-musicians-network-group/events/317705196/",
       "source": "Meetup",
       "sourceName": "Meetup Gurgaon public listings",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "dlf phase",
       "enriched": false
@@ -646,7 +684,7 @@
       "url": "https://lu.ma/uwfsmzdk",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -665,7 +703,7 @@
       "url": "https://www.meetup.com/aws-sbg-at-gurugram-university/events/317577593/",
       "source": "Meetup",
       "sourceName": "Meetup Gurgaon public listings",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -684,7 +722,7 @@
       "url": "https://lu.ma/anycvnb6",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -703,7 +741,7 @@
       "url": "https://lu.ma/lsz2vpvy",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
       "enriched": false
@@ -722,12 +760,31 @@
       "url": "https://lu.ma/dst5xbwh",
       "source": "Luma",
       "sourceName": "Luma Gurugram",
-      "verifiedAt": "2026-12-13T21:46:22.362Z",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
       "geocoded": "area-fallback",
       "geocodeQuery": "gurugram",
+      "enriched": false
+    },
+    {
+      "id": "luma-aHR0cHM6Ly9sdS5tYS",
+      "title": "Idea Validation Lab: The Decision Room — Gurugram",
+      "description": "",
+      "start": "2027-01-13T13:00:00.000Z",
+      "end": "2027-01-13T15:00:00.000Z",
+      "location": "Gurugram",
+      "city": "Gurugram",
+      "lat": 28.4238123,
+      "lng": 77.0655926,
+      "price": "See source",
+      "url": "https://lu.ma/gnoa3fpj",
+      "source": "Luma",
+      "sourceName": "Luma Gurugram",
+      "verifiedAt": "2026-12-14T14:18:25.565Z",
+      "geocoded": "nominatim",
+      "geocodeQuery": "Gurugram, Gurugram, Haryana, India",
       "enriched": false
     }
   ],
   "enriched": false,
-  "geocodedCount": 37
+  "geocodedCount": 40
 }
